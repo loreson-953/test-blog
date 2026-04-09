@@ -1,0 +1,28 @@
+.google-sans-code-font {
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+	font-family: Google Sans Code;
+}
+
+h1 {
+	font-weight: bold;
+	text-align: left;
+	padding-left: 5%;
+}
+
+.header {
+	background-color: #95c3cf;
+	border: solid;
+	border-width: 100%;
+	margin-left: 0%;
+	margin-right: 0%;
+}
+
+.mainlist {
+	text-align: center;
+}
